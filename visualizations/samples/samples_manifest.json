@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/GaMM-official/prepared/static/images\\37.png",
+      "source": "37.png",
       "classes": [
         "crack"
       ],
@@ -27,7 +27,7 @@
     },
     {
       "file": "sample_02_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/GaMM-official/prepared/static/images\\04.png",
+      "source": "04.png",
       "classes": [
         "crack"
       ],
@@ -52,7 +52,7 @@
     },
     {
       "file": "sample_03_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/GaMM-official/prepared/static/images\\12.png",
+      "source": "12.png",
       "classes": [
         "crack"
       ],
@@ -77,7 +77,7 @@
     },
     {
       "file": "sample_04_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/GaMM-official/prepared/dynamic/images\\00120F.png",
+      "source": "00120F.png",
       "classes": [
         "crack"
       ],
@@ -102,7 +102,7 @@
     },
     {
       "file": "sample_05_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/GaMM-official/prepared/static/images\\39.png",
+      "source": "39.png",
       "classes": [
         "crack"
       ],
@@ -127,7 +127,7 @@
     },
     {
       "file": "sample_06_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/GaMM-official/prepared/difficult/images\\22521B.png",
+      "source": "22521B.png",
       "classes": [
         "crack"
       ],
@@ -152,7 +152,7 @@
     },
     {
       "file": "sample_07_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/GaMM-official/prepared/static/images\\47.png",
+      "source": "47.png",
       "classes": [
         "crack"
       ],
@@ -177,7 +177,7 @@
     },
     {
       "file": "sample_08_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/GaMM-official/prepared/dynamic/images\\00023F.png",
+      "source": "00023F.png",
       "classes": [
         "crack"
       ],
@@ -202,7 +202,7 @@
     },
     {
       "file": "sample_09_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/GaMM-official/prepared/static/images\\35.png",
+      "source": "35.png",
       "classes": [
         "crack"
       ],
@@ -227,7 +227,7 @@
     },
     {
       "file": "sample_10_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/GaMM-official/prepared/difficult/images\\22302B.png",
+      "source": "22302B.png",
       "classes": [
         "crack"
       ],
