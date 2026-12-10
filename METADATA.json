@@ -173,6 +173,21 @@
       }
     }
   },
+  "image_overlap": {
+    "n_unique_images": 22,
+    "rule": "Copies, resized copies and crops of an image in another LRDDB package count once, in the package that holds the original.",
+    "audit_date": "2026-12-10",
+    "counted_elsewhere": [
+      {
+        "dataset": "ael-esar-segmentation",
+        "n_images": 15,
+        "relation": "copies",
+        "detail": "The static subset is the 15 AEL-ESAR images."
+      }
+    ],
+    "duplicate_files": 0,
+    "reused_by": []
+  },
   "geographic_coverage": {
     "countries": [
       {
