@@ -1,0 +1,59 @@
+{
+  "total_images": 37,
+  "total_annotations": 360,
+  "total_classes": 1,
+  "annotated_images": 37,
+  "annotation_coverage": 1.0,
+  "image_resolution_histogram": {
+    "768x512": 15,
+    "1920x480": 22
+  },
+  "resolution_details": [
+    {
+      "resolution": "768x512",
+      "count": 15
+    },
+    {
+      "resolution": "1920x480",
+      "count": 22
+    }
+  ],
+  "splits_breakdown": {
+    "static": {
+      "images": 15,
+      "annotations": 77,
+      "annotated_images": 15,
+      "annotation_coverage": 1.0,
+      "classes": {
+        "crack": 77
+      },
+      "image_resolution_histogram": {
+        "768x512": 15
+      }
+    },
+    "dynamic": {
+      "images": 16,
+      "annotations": 214,
+      "annotated_images": 16,
+      "annotation_coverage": 1.0,
+      "classes": {
+        "crack": 214
+      },
+      "image_resolution_histogram": {
+        "1920x480": 16
+      }
+    },
+    "difficult": {
+      "images": 6,
+      "annotations": 69,
+      "annotated_images": 6,
+      "annotation_coverage": 1.0,
+      "classes": {
+        "crack": 69
+      },
+      "image_resolution_histogram": {
+        "1920x480": 6
+      }
+    }
+  }
+}
